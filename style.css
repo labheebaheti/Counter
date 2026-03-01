@@ -1,0 +1,30 @@
+*{
+    background-color: rgb(182, 107, 107);
+}
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+
+#btn-container{
+text-align: center;
+display:flex;
+align-items: center;
+justify-content: center;
+}
+
+.buttons{
+    padding: 10px 20px ;
+    font-size: 1.5em;
+    color: white;
+    background-color: rgb(114, 114, 163);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25;
+    margin-left: 2rem;
+}
+.buttons:hover{
+    background-color: rgb(74, 74, 209);
+}
