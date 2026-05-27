@@ -28,3 +28,20 @@ justify-content: center;
 .buttons:hover{
     background-color: rgb(74, 74, 209);
 }
+
+@media (max-width: 600px){
+
+    #countLabel{
+        font-size: 5em;
+    }
+
+    #btn-container{
+        flex-direction: column;
+    }
+
+    .buttons{
+        width: 80%;
+        max-width: 250px;
+        margin-left: 0;
+    }
+}
